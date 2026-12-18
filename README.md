@@ -56,6 +56,15 @@ import gettext # Internationalization/Localization (https://docs.python.org/3.13
 - [Pandas](https://pandas.pydata.org/docs/user_guide/10min.html)
 - [Apache Airflow](https://airflow.apache.org/docs/apache-airflow)
 
+### General-purpose development
+
+- [python-dotenv](https://github.com/theskumar/python-dotenv) — Load configuration from `.env` files.
+- [jmespath](https://jmespath.org/) — Query and filter JSON data.
+- [Ruff](https://docs.astral.sh/ruff/) — Lint and format Python code.
+- [pytest](https://docs.pytest.org/en/stable/) — Write and run tests.
+- [Rich](https://rich.readthedocs.io/en/stable/) — Improve terminal output.
+
+Use the standard library where it is sufficient; for example, `unittest` is already available for tests.
 
 ## Useful commands (Windows)
 
